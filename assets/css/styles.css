@@ -598,3 +598,15 @@ p {
         transition: none !important;
     }
 }
+
+.contact-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 50px;
+    margin-top: 25px;
+}
+
+.contact-details a {
+    font-size: 16px;
+    font-weight: 550;
+}
